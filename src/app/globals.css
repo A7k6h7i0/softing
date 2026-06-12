@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
 :root {
+  --softing-purple: #6c5ce7;
+  --softing-purple-dark: #5b4cdb;
+  --softing-teal: #00cec9;
+  --softing-teal-dark: #00b5b0;
+  --softing-dark: #2d3436;
+  --softing-gray: #636e72;
+  --softing-light: #f8f9fa;
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #2d3436;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-softing-purple: var(--softing-purple);
+  --color-softing-purple-dark: var(--softing-purple-dark);
+  --color-softing-teal: var(--softing-teal);
+  --color-softing-teal-dark: var(--softing-teal-dark);
+  --color-softing-dark: var(--softing-dark);
+  --color-softing-gray: var(--softing-gray);
+  --color-softing-light: var(--softing-light);
+  --font-sans: var(--font-poppins);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  width: 100%;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  overflow-x: hidden;
+  width: 100%;
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  width: 100%;
+}
+
+::selection {
+  background-color: var(--softing-purple);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--softing-purple);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--softing-purple-dark);
 }
